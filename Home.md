@@ -10,7 +10,8 @@ CSR - client side rendering
 SSR - server side rendering
 การ render html ที่ฝั่ง server เช่น next js,PHP
 เหมาะกับเว็ป e-commerce และอยากให้ติด SEO
-สามารถเลือก code จะให้ไป render ที่ Clinet หรือ Server ได้
+
+Next js สามารถเลือก code จะให้ไป render ที่ Clinet หรือ Server ได้
 
 ***
 
