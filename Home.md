@@ -48,9 +48,20 @@ https://nextjs.org/
 กำลังติดตั้ง
 
 <img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/a16b67d7-022c-40fc-8db7-3a930a439f78">
+<img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/742acfbe-ff26-4988-bc15-cbbdd36470fa">
+
 
 ***
 
 # Start โปรเจค
+ถ้ามี yarn ใช้คำสั่ง yarn dev ไม่มีใช้คำสั่ง npm run dev
+
+defult port 3000
+
+<img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/475c38ce-b925-47b2-9864-39142c60a516">
+
+<img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/9e67b1f2-3fbe-4c17-a763-bee816fc232b">
+
+
 
 
