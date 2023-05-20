@@ -22,8 +22,6 @@ https://nextjs.org/
 
 <img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/ca8979bd-6858-449a-815f-cee60288ca06">
 
-<img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/eb98775f-dab7-48ef-a407-59e567c7d9ae">
-
 ตอบ y
 
 <img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/cc74b679-29f0-4052-8e1e-7d318aa55da0">
