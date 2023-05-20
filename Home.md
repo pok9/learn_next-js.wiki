@@ -18,9 +18,18 @@ Next js สามารถเลือก code จะให้ไป render ท�
 # การสร้างโปรเจคด้วย Next js v.13
 https://nextjs.org/
 
-1.ใช้คำสั่ง => npx create-next-app@latest --typescript
+1.ใช้คำสั่ง => npx create-next-app@latest
+
+<img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/ca8979bd-6858-449a-815f-cee60288ca06">
 
 <img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/eb98775f-dab7-48ef-a407-59e567c7d9ae">
+
+ตอบ y
+
+<img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/cc74b679-29f0-4052-8e1e-7d318aa55da0">
+
+
+
 
 2.ตั้งชื่อต้องเป็นตัวเล็กหมดห้ามเป็นตัวใหญ่ถ้าแบ่งต้องใช้เครื่องหมาย - เช่น my-app
 
@@ -38,11 +47,11 @@ https://nextjs.org/
 
 <img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/0692ffcf-66b2-4719-8099-e1cbf4e3a7bd">
 
-6.ติดตั้ง App Router เลือก Yes
+6.ติดตั้ง structure แบบใหม่ ชื่อว่า App Router เลือก Yes
 
 <img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/4d34f819-d5b3-43eb-937d-00c9916cd6f1">
 
-7.คุณต้องการปรับแต่งนามแฝงการนำเข้าเริ่มต้นหรือไม่ ไม่ต้องปรับแต่ง
+7.คุณต้องการปรับแต่งนามแฝงการนำเข้าเริ่มต้นหรือไม่ ไม่ต้องปรับแต่ง ใช้เครื่องหมาย @ แทน /src เลือก No
 
 <img width="700" alt="image" src="https://github.com/pok9/learn_next-js/assets/47868032/57a34b91-892c-4077-89af-2db37ec33459">
 
